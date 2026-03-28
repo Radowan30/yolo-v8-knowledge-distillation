@@ -1,0 +1,25 @@
+# =============================================================================
+# PCB Defect Dataset Configuration
+# =============================================================================
+# IMPORTANT: Change the 'path' value below to where YOUR dataset is located.
+# Example: path: /home/username/datasets/pcb_dataset
+#          path: /data/HRI_PCB
+# =============================================================================
+
+path: /path/to/your/pcb_dataset   # <-- CHANGE THIS to your dataset folder
+
+train: images/train
+val: images/val
+test: images/test
+
+# Number of defect classes
+nc: 6
+
+# Class names (do not change these)
+names:
+  0: missing_hole
+  1: mouse_bite
+  2: open_circuit
+  3: short
+  4: spur
+  5: spurious_copper
